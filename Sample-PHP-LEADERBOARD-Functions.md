@@ -10,7 +10,10 @@
 
 `"Rank: ".$result['rank']." of ".$total;` 
 
-## Top X Players/Scores/Ranks
+## Top X Players/Scores/Ranks 
+###  `const DEFAULT_PAGE_SIZE = 5;' in 'Leaderboard.php` equals 5 results/page. 
+#### Set `DEFAULT_PAGE_SIZE = 10` for Top 10 results and so forth...
+
 `red = new Leaderboard('scores');`
 
 `total =  $red->leaders(1);`
